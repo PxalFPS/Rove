@@ -23,12 +23,13 @@ Rove is a file manager you can use instead of File Explorer. It's written in Rus
 - **Tabs.** Keep several folders open in one window. They come back when you restart Rove.
 - **Two folders side by side.** Press **Ctrl+Shift+D** to split the window and **F6** to switch sides. **Shift+F5** copies what you selected to the other side, and **Shift+F6** moves it.
 - **Previews.** Select a photo, video, PDF, document or code file to see it beside the list.
+- **Media player and picture viewer.** Watch videos and look through pictures in Rove's own window, with nothing else to install.
 - **Six views.** Details, list, grid, cards, columns and photos.
 - **Search and filter.** Find files by name, or filter the folder you're in as you type.
 - **Archives.** Open ZIP, 7z, TAR and ISO files like folders.
 - **Tags.** Make your own colour tags and find everything that has one.
 - **Command palette.** Type what you want to do instead of looking for it in a menu.
-- **Looks.** Dark, light and black themes, accent colours, and glass effects on Windows 11.
+- **Looks.** Dark, light and black themes, accent colours, and glass effects on Windows 11. Rove's folder icon takes your Windows accent colour too.
 - **Automatic updates.** Rove looks for a new version every hour and downloads it from GitHub. An **Update** button then appears at the top of the window. You can also check yourself in **Settings → System → Updates**, or turn it off there.
 
 | | |
@@ -56,10 +57,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Rove-Setup.exe
 ```
 
-Version 0.1.0 should show:
+Version 0.2.0 should show:
 
 ```
-2c7529931a350f7d4a1f4f72250453791e4464ad75b95a7ccd82ab885bb7f320
+4af050ab8f285f5f192734294c624f447826d7098522ee46bdb827a33564ee98
 ```
 
 </details>
