@@ -9,9 +9,9 @@
 <p align="center">Windows 10 (1809 or newer) and Windows 11, 64-bit · about 27 MB · no administrator rights needed</p>
 
 <p align="center">
-  <a href="https://github.com/PxalFPS/Rove/blob/main/video/rove-launch-film.mp4"><img src="images/launch-film.webp" width="300" alt="The Rove launch film: the window slides out of the purple folder, opens a folder, scrolls through photos and selects some"></a>
+  <a href="https://github.com/PxalFPS/Rove/raw/main/video/rove-launch-film.mp4"><img src="images/launch-film.webp" width="300" alt="The Rove launch film: the window slides out of the purple folder, opens a folder, scrolls through photos and selects some"></a>
   <br>
-  <a href="https://github.com/PxalFPS/Rove/blob/main/video/rove-launch-film.mp4">Watch the launch film with sound</a> (15 seconds)
+  <a href="https://github.com/PxalFPS/Rove/raw/main/video/rove-launch-film.mp4">Download the launch film with sound</a> (15 seconds, 7 MB)
 </p>
 
 ![Rove showing a folder of photos with a preview beside it](images/grid.png)
