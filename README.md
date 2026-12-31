@@ -24,6 +24,7 @@ Rove is a file manager you can use instead of File Explorer. It's written in Rus
 - **Two folders side by side.** Press **Ctrl+Shift+D** to split the window and **F6** to switch sides. **Shift+F5** copies what you selected to the other side, and **Shift+F6** moves it.
 - **Previews.** Select a photo, video, PDF, document or code file to see it beside the list.
 - **Media player and picture viewer.** Watch videos and look through pictures in Rove's own window, with nothing else to install.
+- **File picker.** Rove's own window for opening files, saving them and choosing folders. In another program's Open or Save window, press **Ctrl+Alt+O** to choose with Rove instead. You can turn it off in **Settings → Windows Integration**.
 - **Six views.** Details, list, grid, cards, columns and photos.
 - **Search and filter.** Find files by name, or filter the folder you're in as you type.
 - **Archives.** Open ZIP, 7z, TAR and ISO files like folders.
@@ -40,13 +41,13 @@ Rove is a file manager you can use instead of File Explorer. It's written in Rus
 
 1. [Download Rove-Setup.exe](https://github.com/PxalFPS/Rove/releases/latest/download/Rove-Setup.exe) and open it.
 2. Rove isn't code signed yet, so Windows may say **Windows protected your PC**. Select **More info**, then **Run anyway**.
-3. Leave **Use Rove instead of File Explorer** on if you want folders and Win+E to open in Rove, then press **Install**.
+3. Leave **Use Rove instead of File Explorer** on if you want folders and Win+E to open in Rove, and **Use Rove File Picker** on if you want its file picker. Then press **Install**.
 
 <p align="center">
-  <img src="images/installer.png" width="640" alt="The Rove installer, with switches for replacing File Explorer and for a desktop shortcut">
+  <img src="images/installer.png" width="640" alt="The Rove installer, with switches for replacing File Explorer, for the file picker and for a desktop shortcut">
 </p>
 
-**Going back to File Explorer.** In Rove, open **Settings → Rove and Windows → Replace File Explorer** and turn it off. Removing Rove in Windows' **Settings → Apps** also gives your folders back to File Explorer.
+**Going back to File Explorer.** In Rove, open **Settings → Windows Integration** and turn it off. Removing Rove in Windows' **Settings → Apps** also gives your folders back to File Explorer.
 
 <details>
 <summary>Check your download</summary>
@@ -57,10 +58,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Rove-Setup.exe
 ```
 
-Version 0.2.1 should show:
+Version 0.3.0 should show:
 
 ```
-d63247af50a997a8ff464925dca53b4e6641d66d879ea8f98ca53b0adcb6f6f7
+4e3b3903f391df8e3d1276abd5c2598d46f71f660766403cfa8659ce33a2302c
 ```
 
 </details>
@@ -68,8 +69,8 @@ d63247af50a997a8ff464925dca53b4e6641d66d879ea8f98ca53b0adcb6f6f7
 ## Good to know
 
 - This is an early version. It has been tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet. Some glass effects need Windows 11.
-- Windows still uses File Explorer for the desktop, the taskbar and the Open and Save windows of other programs. Rove doesn't replace those or remove File Explorer.
-- With Rove as the default, it starts with Windows and waits in the background so that Win+E works.
+- Windows still uses File Explorer for the desktop, the taskbar and the Open and Save windows of other programs. Rove doesn't replace those or remove File Explorer. The file picker's shortcut works in Windows' standard Open and Save windows, not in ones a program draws itself or in programs running as administrator.
+- With Rove as the default, or with the file picker on, it starts with Windows and waits in the background so that Win+E and the shortcut work.
 - Your settings stay on your PC, in `%APPDATA%\rove`.
 
 ## Credits and licence
