@@ -58,10 +58,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Rove-Setup.exe
 ```
 
-Version 0.4.0 should show:
+Version 0.4.1 should show:
 
 ```
-776a005126ac29ebb06d89661974adafeff85bea7e4087f31bdd8bbc912066d2
+5c7e672c609d7e8cfcf59548a6fd80f2df515ef3d73f41e99630feee7b229f89
 ```
 
 </details>
